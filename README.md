@@ -132,6 +132,13 @@ reports/
   figures/
 ```
 
+## İlgili çalışmalar
+
+- [Süreç uygunluk analizi](https://github.com/olcayto-akbudak/process-conformance-miner)
+- [Ödeme ve fatura mutabakatı](https://github.com/olcayto-akbudak/payment-ledger-reconciliation)
+- [Çok kademeli stok ve kapasite](https://github.com/olcayto-akbudak/multi-echelon-inventory)
+- Not: [Satın alma–ödeme sürecinde bekleme ve kontrol istisnaları](https://olcayto-akbudak.github.io/notlar/p2p-surec-madenciligi.html)
+
 ## Kaynak ve lisans
 
 - Veri: van Dongen, B.F. (2019). *BPI Challenge 2019*. 4TU.ResearchData. [doi:10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1](https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1). Veri bu depoda yer almaz. `make data` resmî dosyanın herkese açık bir kopyasını indirir ve SHA-256 ile doğrular.
